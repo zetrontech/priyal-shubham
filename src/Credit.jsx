@@ -11,7 +11,7 @@ export default function Credit() {
       target="_blank"
       rel="noreferrer"
       aria-label="Crafted by Zetron Tech: chat on WhatsApp"
-      style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: 8, color: 'inherit', textDecoration: 'none' }}
+      style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: 8, color: 'inherit', textDecoration: 'none', borderBottom: 'none' }}
     >
       <span>Crafted by</span>
       <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
