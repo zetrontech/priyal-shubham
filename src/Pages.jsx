@@ -180,7 +180,7 @@ export default function Pages({ ui, revealed, onReveal }) {
             <Hi size={3} color={col.u} delay={2}>ना मैं चलूँ, ना मैं बोलूँ, फिर भी न्योता देने आया हूँ</Hi>
             <Hi size={3} color={col.u} delay={2.1}>अपनी प्यारी भुआ की शादी में आप सबको</Hi>
             <Hi size={3} color={col.u} delay={2.2}>प्यार से बुलाने आया हूँ</Hi>
-            <Hi head size={4} color={MAROON} delay={2.4} style={{ marginTop: w(0.6) }}>– हितांक्ष भण्डारी</Hi>
+            <Hi head size={4} color={MAROON} delay={2.4} style={{ marginTop: w(0.6) }}>– हिताक्ष भण्डारी</Hi>
           </div>
         </Frame>
       </Page>
